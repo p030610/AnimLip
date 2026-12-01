@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5
 
 https://github.com/user-attachments/assets/701e9acb-815a-424b-9a3c-d894a1d7d506
 
-**한국어 모델 비교 · 9.96초.**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 이 영상의 화면 표기에서 **AnimLip**, **E350**은 직접 학습한 체크포인트 결과입니다. 이어지는 세 열은 VideoReTalking, LatentSync 1.5, MuseTalk 1.5입니다. [클립 출처와 전처리](docs/demos.md#softcon-showcase)
+**한국어 모델 비교 · 9.96초.**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 각 열은 **GT → AnimLip → E350 → VideoReTalking → LatentSync 1.5 → MuseTalk 1.5** 순서입니다. 비교 영상에 사용한 [가중치 출처와 전처리](docs/demos.md#softcon-showcase)를 함께 기록했습니다.
 
 ### TA2.0 평가
 
