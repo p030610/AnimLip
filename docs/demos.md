@@ -13,7 +13,9 @@ The two clips below come from the [TA2.0 Animation Dataset](https://huggingface.
 
 The pipeline illustration in the README reproduces Figure 1 from the author's [final AJOU SOFTCON poster](https://softcon.ajou.ac.kr/works/works?uid=2530).
 
-## Character gallery
+## Character gallery archive
+
+The README now features four clips selected by mouth-timing and appearance review. See [selection notes](sample-selection.md). The following 18 clips remain available as the earlier gallery archive.
 
 These 18 TA2.0 excerpts show the original video (left) and audio-driven MotionDiT epoch 350 (right). Each covers frames 0–248 at 25 fps with the original speech. The gallery edit removes the middle extracted-motion diagnostic panel of the pilot comparison and copies its AAC stream. Each silent thumbnail previews only the generated panel. See [TA2 source and speech credits](#provenance-and-attribution).
 
