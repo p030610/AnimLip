@@ -10,6 +10,50 @@
 
 **[영어 제어 시연 · 소리와 함께 보기 · 9.96초](assets/demos/ta2-e350-controls-en.mp4)**　위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 영상은 직접 학습한 MotionDiT의 350 epoch 체크포인트(E350)로 생성했습니다.
 
+## 캐릭터별 발화 영상 18편
+
+각 영상은 같은 TA2.0 발화의 **원본(GT, 왼쪽)과 E350 생성 결과(오른쪽)**를 동시에 보여줍니다. 아래에는 생성된 얼굴만 미리보기로 담았습니다. 얼굴을 누르면 원음이 포함된 9.96초 비교 영상이 열립니다.
+
+### 영어 발화
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-07923.mp4"><img src="assets/previews/gallery/e350-en-07923.webp" width="200" alt="영어 발화 · 얼굴 클로즈업 E350 미리보기"><br>얼굴 클로즈업</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-07461.mp4"><img src="assets/previews/gallery/e350-en-07461.webp" width="200" alt="영어 발화 · 안경을 쓴 금발 캐릭터 E350 미리보기"><br>안경을 쓴 금발 캐릭터</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-10743.mp4"><img src="assets/previews/gallery/e350-en-10743.webp" width="200" alt="영어 발화 · 3D 남성 캐릭터 E350 미리보기"><br>3D 남성 캐릭터</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-02289.mp4"><img src="assets/previews/gallery/e350-en-02289.webp" width="200" alt="영어 발화 · 옆으로 향한 얼굴 E350 미리보기"><br>옆으로 향한 얼굴</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-02659.mp4"><img src="assets/previews/gallery/e350-en-02659.webp" width="200" alt="영어 발화 · 짙은 음영의 초상 E350 미리보기"><br>짙은 음영의 초상</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-09323.mp4"><img src="assets/previews/gallery/e350-en-09323.webp" width="200" alt="영어 발화 · 수채화풍 초상 E350 미리보기"><br>수채화풍 초상</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-05575.mp4"><img src="assets/previews/gallery/e350-en-05575.webp" width="200" alt="영어 발화 · 위를 바라보는 얼굴 E350 미리보기"><br>위를 바라보는 얼굴</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-09516.mp4"><img src="assets/previews/gallery/e350-en-09516.webp" width="200" alt="영어 발화 · 푸른 조명의 3D 캐릭터 E350 미리보기"><br>푸른 조명의 3D 캐릭터</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-en-09890.mp4"><img src="assets/previews/gallery/e350-en-09890.webp" width="200" alt="영어 발화 · 웃는 표정의 캐릭터 E350 미리보기"><br>웃는 표정의 캐릭터</a></td>
+  </tr>
+</table>
+
+### 한국어 발화
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-05640.mp4"><img src="assets/previews/gallery/e350-ko-05640.webp" width="200" alt="한국어 발화 · 흑백 선화 E350 미리보기"><br>흑백 선화</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-02063.mp4"><img src="assets/previews/gallery/e350-ko-02063.webp" width="200" alt="한국어 발화 · 흰 머리의 정면 초상 E350 미리보기"><br>흰 머리의 정면 초상</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-03602.mp4"><img src="assets/previews/gallery/e350-ko-03602.webp" width="200" alt="한국어 발화 · 팔짱 낀 3D 캐릭터 E350 미리보기"><br>팔짱 낀 3D 캐릭터</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-01652.mp4"><img src="assets/previews/gallery/e350-ko-01652.webp" width="200" alt="한국어 발화 · 둥근 안경과 미소 E350 미리보기"><br>둥근 안경과 미소</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-00900.mp4"><img src="assets/previews/gallery/e350-ko-00900.webp" width="200" alt="한국어 발화 · 옆으로 향한 긴 머리 캐릭터 E350 미리보기"><br>옆으로 향한 긴 머리 캐릭터</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-06852.mp4"><img src="assets/previews/gallery/e350-ko-06852.webp" width="200" alt="한국어 발화 · 사선 구도의 클로즈업 E350 미리보기"><br>사선 구도의 클로즈업</a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-01613.mp4"><img src="assets/previews/gallery/e350-ko-01613.webp" width="200" alt="한국어 발화 · 흑백 명암 초상 E350 미리보기"><br>흑백 명암 초상</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-00962.mp4"><img src="assets/previews/gallery/e350-ko-00962.webp" width="200" alt="한국어 발화 · 줄무늬 상의의 캐릭터 E350 미리보기"><br>줄무늬 상의의 캐릭터</a></td>
+    <td width="33%" align="center"><a href="assets/demos/gallery/e350-ko-05833.mp4"><img src="assets/previews/gallery/e350-ko-05833.webp" width="200" alt="한국어 발화 · 역광의 옆얼굴 E350 미리보기"><br>역광의 옆얼굴</a></td>
+  </tr>
+</table>
+
 ## 음성에서 얼굴 영상까지
 
 ![HuBERT 음성과 참조 얼굴 조건을 받는 MotionDiT, Teeth Score Regressor, 얼굴 특징 워핑과 SPADE 디코더를 잇는 구조](assets/previews/softcon-pipeline.webp)

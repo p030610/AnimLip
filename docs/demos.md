@@ -13,6 +13,31 @@ The two clips below come from the [TA2.0 Animation Dataset](https://huggingface.
 
 The pipeline illustration in the README reproduces Figure 1 from the author's [final AJOU SOFTCON poster](https://softcon.ajou.ac.kr/works/works?uid=2530).
 
+## Character gallery
+
+These 18 TA2.0 excerpts show the original video (left) and audio-driven MotionDiT epoch 350 (right). Each covers frames 0–248 at 25 fps with the original speech. The gallery edit removes the middle extracted-motion diagnostic panel of the pilot comparison and copies its AAC stream. Each silent thumbnail previews only the generated panel. See [TA2 source and speech credits](#provenance-and-attribution).
+
+| Language | TA2 clip | TA2 reference ID | Comparison |
+| --- | --- | --- | --- |
+| English | `clip_07923` | `ref_06231` | [GT and E350](../assets/demos/gallery/e350-en-07923.mp4) |
+| English | `clip_07461` | `ref_02390` | [GT and E350](../assets/demos/gallery/e350-en-07461.mp4) |
+| English | `clip_10743` | `ref_03666` | [GT and E350](../assets/demos/gallery/e350-en-10743.mp4) |
+| English | `clip_02289` | `ref_00352` | [GT and E350](../assets/demos/gallery/e350-en-02289.mp4) |
+| English | `clip_02659` | `ref_06563` | [GT and E350](../assets/demos/gallery/e350-en-02659.mp4) |
+| English | `clip_09323` | `ref_06026` | [GT and E350](../assets/demos/gallery/e350-en-09323.mp4) |
+| English | `clip_05575` | `ref_01477` | [GT and E350](../assets/demos/gallery/e350-en-05575.mp4) |
+| English | `clip_09516` | `ref_04369` | [GT and E350](../assets/demos/gallery/e350-en-09516.mp4) |
+| English | `clip_09890` | `ref_06805` | [GT and E350](../assets/demos/gallery/e350-en-09890.mp4) |
+| Korean | `clip_05640` | `ref_00629` | [GT and E350](../assets/demos/gallery/e350-ko-05640.mp4) |
+| Korean | `clip_02063` | `ref_04642` | [GT and E350](../assets/demos/gallery/e350-ko-02063.mp4) |
+| Korean | `clip_03602` | `ref_03649` | [GT and E350](../assets/demos/gallery/e350-ko-03602.mp4) |
+| Korean | `clip_01652` | `ref_01055` | [GT and E350](../assets/demos/gallery/e350-ko-01652.mp4) |
+| Korean | `clip_00900` | `ref_02738` | [GT and E350](../assets/demos/gallery/e350-ko-00900.mp4) |
+| Korean | `clip_06852` | `ref_07081` | [GT and E350](../assets/demos/gallery/e350-ko-06852.mp4) |
+| Korean | `clip_01613` | `ref_02799` | [GT and E350](../assets/demos/gallery/e350-ko-01613.mp4) |
+| Korean | `clip_00962` | `ref_02105` | [GT and E350](../assets/demos/gallery/e350-ko-00962.mp4) |
+| Korean | `clip_05833` | `ref_00075` | [GT and E350](../assets/demos/gallery/e350-ko-05833.mp4) |
+
 ## Korean full-face comparison
 
 [Play the 3.84-second full-face comparison](../assets/demos/ta2-korean-fullface.mp4). It places Official Ditto's released-native motion stitch beside E350 routing `face21_lip_g2`, with the shared synchronized audio from the same benchmark condition. Both outputs use TA2 sample `clip_00209` (`ref_03160`, active motion, Korean), seed 1701, 96 frames at 25 fps, and a 1280x1280 source canvas. This is a qualitative pair; cross-model coverage and metrics are recorded in the benchmark notes.
