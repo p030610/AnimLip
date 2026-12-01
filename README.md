@@ -4,35 +4,42 @@
 
 **박성재 · 지도교수 유리**　|　아주대학교 2026-2 AJOU SOFTCON 자기주도연구
 
+## 말하고, 고개를 움직이고, 눈을 깜빡이는 캐릭터
+
+**영어 5편 · 한국어 5편.** 채색 일러스트, 흑백 선화, 수채화풍, 3D풍 캐릭터를 담았습니다. 아래 재생 버튼을 누르면 **이 페이지 안에서** 각 9.96초 영상을 볼 수 있습니다. **기본은 음소거**이며, 플레이어의 스피커 버튼으로 원래 발화 음성을 들을 수 있습니다.
+
+<table>
+  <tr><th width="50%">English</th><th width="50%">한국어</th></tr>
+  <tr>
+    <td><b>부드러운 채색 · 어린 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/68046837-08a3-409b-b8db-64ae27453d08"></video></td>
+    <td><b>반실사 일러스트 · 흰 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/7941fd0e-2065-4cf5-8b45-1d3f76f2b752"></video></td>
+  </tr>
+  <tr>
+    <td><b>굵은 선과 음영 · 남성 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/6e57eda6-bad9-4bde-a683-5feeab43dfcf"></video></td>
+    <td><b>흑백 만화 · 선화 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/05b2c42e-372d-426a-8c3d-f293b5394059"></video></td>
+  </tr>
+  <tr>
+    <td><b>애니메이션풍 · 사선 클로즈업</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/bcd45809-055f-4c84-97de-b0923a29129b"></video></td>
+    <td><b>애니메이션풍 · 푸른 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/b8ea8419-a08a-4b65-bd9b-86a2fa2388c9"></video></td>
+  </tr>
+  <tr>
+    <td><b>수채화풍 · 파스텔 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/309eed08-16e7-43ac-b47b-cfc47aa467c2"></video></td>
+    <td><b>흑백 일러스트 · 명암과 질감</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/64dd77b3-aa5e-40f2-a340-60732725b23c"></video></td>
+  </tr>
+  <tr>
+    <td><b>3D풍 · 푸른 조명</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/baa0b82c-3c0a-4e41-93c9-1c05b82dce22"></video></td>
+    <td><b>3D풍 · 큰 눈과 둥근 얼굴</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/7058e5d4-c075-4f38-af1c-595c9ca42de0"></video></td>
+  </tr>
+</table>
+
+모두 직접 학습한 MotionDiT의 **350 epoch 체크포인트(E350)**로 새로 생성한 결과입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
+
 ## 같은 대사에서 머리와 입을 따로 움직이기
 
-[![같은 영어 발화를 세 가지 머리 각도와 세 가지 입 모션 배율로 렌더링한 E350 영상](assets/previews/ta2-e350-controls-en.webp)](assets/demos/ta2-e350-controls-en.mp4)
+<video controls muted playsinline src="https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5"></video>
 
-**[영어 제어 시연 · 소리와 함께 보기 · 9.96초](assets/demos/ta2-e350-controls-en.mp4)**　위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 영상은 직접 학습한 MotionDiT의 350 epoch 체크포인트(E350)로 생성했습니다.
+**영어 제어 시연 · 9.96초.** 위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 영상도 E350으로 생성했습니다.
 
-## 선별한 영어·한국어 발화 영상
-
-입의 열림·닫힘 타이밍, 얼굴과 입 주변의 형태, 발화 길이를 함께 검토해 고른 E350 예시입니다. 각 영상은 **원본(GT, 왼쪽)과 생성 결과(오른쪽)**를 같은 음성으로 9.96초 동안 비교합니다. 얼굴을 누르면 소리가 포함된 영상이 열립니다.
-
-### 영어
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="assets/demos/gallery/e350-en-09516.mp4"><img src="assets/previews/gallery/e350-en-09516.webp" width="280" alt="영어 · 푸른 조명의 3D 캐릭터 E350 미리보기"><br>푸른 조명의 3D 캐릭터 · 9.96초</a></td>
-    <td width="50%" align="center"><a href="assets/demos/gallery/e350-en-09890.mp4"><img src="assets/previews/gallery/e350-en-09890.webp" width="280" alt="영어 · 미소 짓는 캐릭터 E350 미리보기"><br>미소 짓는 캐릭터 · 9.96초</a></td>
-  </tr>
-</table>
-
-### 한국어
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="assets/demos/gallery/e350-ko-06852.mp4"><img src="assets/previews/gallery/e350-ko-06852.webp" width="280" alt="한국어 · 사선 구도의 클로즈업 E350 미리보기"><br>사선 구도의 클로즈업 · 9.96초</a></td>
-    <td width="50%" align="center"><a href="assets/demos/gallery/e350-ko-02063.mp4"><img src="assets/previews/gallery/e350-ko-02063.webp" width="280" alt="한국어 · 흰 머리의 정면 초상 E350 미리보기"><br>흰 머리의 정면 초상 · 9.96초</a></td>
-  </tr>
-</table>
-
-선별 과정과 남아 있는 오차는 [예시 영상 검토](docs/sample-selection.md)에 기록했습니다.
 
 ## 음성에서 얼굴 영상까지
 
@@ -46,9 +53,9 @@
 
 ## 스타일화된 얼굴에서 무엇이 달라지는가
 
-[![한국어 캐릭터의 동일 시점에서 GT와 다섯 생성 결과의 얼굴 및 입 확대를 나란히 배치한 영상](assets/previews/ta2-model-comparison-ko.webp)](assets/demos/ta2-model-comparison-ko.mp4)
+<video controls muted playsinline src="https://github.com/user-attachments/assets/701e9acb-815a-424b-9a3c-d894a1d7d506"></video>
 
-**[한국어 모델 비교 · 소리와 함께 보기 · 9.96초](assets/demos/ta2-model-comparison-ko.mp4)**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 이 영상의 화면 표기에서 **AnimLip**은 기존 시연에 사용한 공식 Ditto 가중치 결과이고, **E350**은 직접 학습한 체크포인트 결과입니다. 이어지는 세 열은 VideoReTalking, LatentSync 1.5, MuseTalk 1.5입니다. [클립 출처와 전처리](docs/demos.md#softcon-showcase)
+**한국어 모델 비교 · 9.96초.**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 이 영상의 화면 표기에서 **AnimLip**은 기존 시연에 사용한 공식 Ditto 가중치 결과이고, **E350**은 직접 학습한 체크포인트 결과입니다. 이어지는 세 열은 VideoReTalking, LatentSync 1.5, MuseTalk 1.5입니다. [클립 출처와 전처리](docs/demos.md#softcon-showcase)
 
 ### TA2.0 평가
 
