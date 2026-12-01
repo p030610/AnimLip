@@ -2,6 +2,17 @@
 
 These selected clips are qualitative research examples that make individual behaviors easier to inspect. Metrics and protocols are recorded in the linked experiment notes. All published frames use synthetic animation from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset); no real-person or game footage is included.
 
+## SOFTCON showcase
+
+The two clips below come from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset). Each edit covers frames 0–248 at 25 fps (9.96 s) and uses that clip's original embedded speech. See [TA2 audio credits](#provenance-and-attribution) for the original providers and licenses. The previews are a resized silent excerpt and a still, respectively.
+
+| Video | Source and edit |
+| --- | --- |
+| [English E350 control](../assets/demos/ta2-e350-controls-en.mp4) | TA2 `clip_06131`, reference frame 0. E350 (epoch 350, update 506450) and the frozen renderer. The same seed-1701 motion is rendered with yaw offsets −10°, 0°, +10° or lip gains 0.65×, 1.00×, 1.45× relative to the TA2 base lip gain of 2. The lower row is a synchronized mouth crop. |
+| [Korean model comparison](../assets/demos/ta2-model-comparison-ko.mp4) | TA2 `clip_06449`, original speech. From left to right: ground truth, released Ditto (on-screen label **AnimLip**), trained **E350**, VideoReTalking, LatentSync 1.5, MuseTalk 1.5. Both Ditto-family runs use reference frame 6. For this presentation edit the missing face boxes were interpolated for MuseTalk and VideoReTalking. This edit is separate from the benchmark success counts. |
+
+The pipeline illustration in the README reproduces Figure 1 from the author's [final AJOU SOFTCON poster](https://softcon.ajou.ac.kr/works/works?uid=2530).
+
 ## Korean full-face comparison
 
 [Play the 3.84-second full-face comparison](../assets/demos/ta2-korean-fullface.mp4). It places Official Ditto's released-native motion stitch beside E350 routing `face21_lip_g2`, with the shared synchronized audio from the same benchmark condition. Both outputs use TA2 sample `clip_00209` (`ref_03160`, active motion, Korean), seed 1701, 96 frames at 25 fps, and a 1280x1280 source canvas. This is a qualitative pair; cross-model coverage and metrics are recorded in the benchmark notes.

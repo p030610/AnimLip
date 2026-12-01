@@ -1,66 +1,47 @@
-# AnimLip
+# AnimLip · 음성 동기화를 위한 아바타 안면 애니메이션 생성
 
-Audio-driven talking-face and lip-sync research for real faces and animation.
+캐릭터의 참조 얼굴과 더빙 음성으로 말하는 얼굴을 생성하고, 같은 대사에서도 애니메이터가 입을 얼마나 벌릴지, 머리를 어느 쪽으로 돌릴지 조절하는 연구입니다. 셀 애니메이션과 선화에서 입을 다시 그릴 때 원래의 선과 단색 채색이 얼마나 보존되는지도 살펴봤습니다.
 
-<a href="assets/demos/ta2-korean-fullface.mp4">
-  <img src="assets/previews/ta2-korean-fullface.webp" alt="AnimLip Korean full-face paired talking-face sample" width="100%">
-</a>
+**박성재 · 지도교수 유리**　|　아주대학교 2026-2 AJOU SOFTCON 자기주도연구　|　[최종 발표 포스터](https://softcon.ajou.ac.kr/works/works?uid=2530)
 
-[Watch with audio · MP4](assets/demos/ta2-korean-fullface.mp4)
+## 같은 대사에서 머리와 입을 따로 움직이기
 
-AnimLip collects a reviewable record of experiments in audio-conditioned facial motion, rendering, synchronization, controllable motion, and visible teeth. The archive keeps demonstrations close to the experiment notes that describe their conditions.
+[![같은 영어 발화를 세 가지 머리 각도와 세 가지 입 모션 배율로 렌더링한 E350 영상](assets/previews/ta2-e350-controls-en.webp)](assets/demos/ta2-e350-controls-en.mp4)
 
-## Watch selected samples
+**[영어 제어 시연 · 소리와 함께 보기 · 9.96초](assets/demos/ta2-e350-controls-en.mp4)**　위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 영상에는 직접 학습한 MotionDiT의 350 epoch 체크포인트(E350)와 고정 렌더러를 사용했습니다.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="assets/demos/ta2-e350-english.mp4"><img src="assets/previews/ta2-e350-hero.webp" alt="Nine-panel English mouth-motion grid with audio gain and reference-frame variations" width="100%"></a><br>
-      English E350 sample
-    </td>
-    <td width="50%" align="center">
-      <a href="assets/demos/ta2-compare.mp4"><img src="assets/previews/ta2-compare.webp" alt="Nine-panel mouth-motion comparison for one stylized character" width="100%"></a><br>
-      TA2 comparison sample
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="docs/demos.md#controllable-motion"><img src="assets/previews/ta2-control.png" alt="Pipeline schematic of audio-conditioned motion prediction and frozen rendering with gain and reference controls" width="100%"></a><br>
-      Controllable motion
-    </td>
-    <td width="50%" align="center">
-      <a href="docs/demos.md#limitations"><img src="assets/previews/ta2-limitations.png" alt="Three-card limitations infographic about reference sensitivity, gain calibration, and stylized-estimate reliability" width="100%"></a><br>
-      Limitations and observed failure cases
-    </td>
-  </tr>
-</table>
+## 음성에서 얼굴 영상까지
 
-These are selected demonstrations. Their clips make individual behaviors easier to inspect. [Benchmark notes](experiments/ta2-benchmark.md) carry the evaluation setup, cohort coverage, and qualifications for comparative results.
+![최종 포스터의 그림 1. HuBERT 음성과 참조 얼굴 조건을 받는 MotionDiT, Teeth Score Regressor, 얼굴 특징 워핑과 SPADE 디코더를 잇는 구조](assets/previews/softcon-pipeline.webp)
 
-## Research snapshot
+1. **음성에서 모션을 예측합니다.** HuBERT 음성 특징을 영상의 25 fps에 맞춥니다. MotionDiT는 음성과 참조 얼굴 조건으로 노이즈를 제거해 프레임별 표정 변위, 머리 회전, 이동, 스케일을 예측합니다. 학습 시 여섯 모션 그룹별로 위치·속도·가속도 오차와 구간 경계의 연속성을 함께 봅니다.
+2. **치아 노출을 별도로 표현합니다.** 포스터가 제안한 *Teeth Score*는 치아가 적게 보이는 상태에서 많이 보이는 상태까지를 나타내는 스칼라입니다. 같은 크기로 입을 벌려도 치아가 보이는 정도는 다를 수 있습니다. 위 영상이 보여주는 제어는 머리 각도와 입 모션 배율입니다. [치아 노출 회귀 실험](experiments/teeth-visibility.md)
+3. **참조 얼굴을 새 자세로 렌더링합니다.** 기준 프레임에서 외형 특징을 한 번 추출하고, 예측한 3D 키포인트에 맞춰 특징을 워핑합니다. SPADE 디코더가 이를 RGB 프레임으로 복원합니다. 포스터의 렌더러 학습 설계는 전체 얼굴 영상·얼굴·입술 영역의 Perceptual/GAN 손실과 참조 인물을 보존하는 Face-ID 손실을 사용합니다.
 
-The five-model TA2 snapshot includes n=14 same-pair samples driven by original audio and n=7 cross-audio samples driven by replacement audio. The archive preserves the strict held-out split from the recorded evaluation. Generation coverage varies by model and condition. The benchmark record preserves those coverage differences.
+포스터에 보고한 데이터 구성은 실사 발화 영상 HDTF 15.8시간, VoxCeleb2 9.38시간, 다국어 애니메이션 TA2.0 30.3시간으로 총 약 55.5시간입니다.
 
-The latest regression test records MAE of 0.3589 for Wav2Vec2 and 0.3653 for Whisper-small. [Teeth-visibility notes](experiments/teeth-visibility.md) provide the verified findings, scope, and protocol.
+## 스타일화된 얼굴에서 무엇이 달라지는가
 
-```text
-audio
-  -> temporal facial-motion inference
-  -> talking-face rendering
-  -> synchronized frames and evaluation
-```
+[![한국어 캐릭터의 동일 시점에서 GT와 다섯 생성 결과의 얼굴 및 입 확대를 나란히 배치한 영상](assets/previews/ta2-model-comparison-ko.webp)](assets/demos/ta2-model-comparison-ko.mp4)
 
-## Explore the archive
+**[한국어 모델 비교 · 소리와 함께 보기 · 9.96초](assets/demos/ta2-model-comparison-ko.mp4)**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 이 영상의 화면 표기에서 **AnimLip**은 기존 시연에 사용한 공식 Ditto 가중치 결과이고, **E350**은 직접 학습한 체크포인트 결과입니다. 이어지는 세 열은 VideoReTalking, LatentSync 1.5, MuseTalk 1.5입니다. [클립 출처와 전처리](docs/demos.md#softcon-showcase)
 
-- [Experiment index](experiments/index.md) maps each result to its status and source record.
-- [LNet and SyncNet](experiments/lnet-syncnet.md) traces lower-face and synchronization studies.
-- [KoNet](experiments/konet.md) records the Korean evaluation work.
-- [Ditto and MotionDiT](experiments/ditto-motiondit.md) covers motion generation and the frozen renderer.
-- [TA2 benchmark](experiments/ta2-benchmark.md) documents the cohort, coverage, and metric context.
-- [Teeth visibility](experiments/teeth-visibility.md) records the visibility encoder experiment.
+### 최종 포스터의 TA2.0 평가
 
-## Reproduce and cite
+원래 음성을 사용한 80개 클립과, 같은 80개 영상에 다른 음성을 짝지은 조건을 평가했습니다. 포스터에 기재된 추론 성공 수는 AnimLip 80, LatentSync 43, MuseTalk 18, VideoReTalking 15입니다. 아래 수치는 **포스터의 정량표** 그대로이며, 추론에 성공한 영상에서 산출했습니다.
 
-[Reproducibility notes](reproducibility/README.md) distinguish score replay, fresh inference with available assets, and report-only results. [Data and licenses](docs/data-and-licenses.md) identifies source material, attribution, and redistribution boundaries.
+| 모델 | 입 주변 PSNR ↑ (dB) | 입 주변 VGG-LPIPS ↓ | FID ↓ | FVD-16 ↓ |
+| --- | ---: | ---: | ---: | ---: |
+| AnimLip (포스터의 Ours) | 10.29 | 0.504 | 37.04 | 158.40 |
+| MuseTalk 1.5 | 12.09 | 0.503 | **28.02** | 123.19 |
+| VideoReTalking | **12.67** | **0.469** | 30.25 | **101.64** |
 
-The repository presents a research record with documented evidence and representative media. Read the linked experiment pages before comparing results across models or conditions.
+AnimLip의 강점으로 보고한 결과는 다양한 스타일에서 영상을 생성하고 모션을 제어할 수 있었다는 점입니다. 품질 지표에서는 위 표처럼 다른 모델이 앞선 항목이 있습니다. 모델별 성공 표본이 달라 수치만으로 전체 80개 클립의 품질 순위를 정하기 어렵습니다.
+
+별도로 보관한 **11월 27일 E350 실행 기록**은 원음·교체 음성 각각 69/80 성공입니다. 포스터의 80/80과 이 실행 기록을 연결하는 클립별 내역은 공개 자료에서 확인되지 않습니다. 다섯 모델이 공통으로 성공한 원음 14개·교체 음성 7개의 지표와 실패 건수는 [벤치마크 기록](experiments/ta2-benchmark.md)에서 확인할 수 있습니다.
+
+## 한계와 후속 실험
+
+선화에서 치아와 입 안쪽을 안정적으로 구분하는 일, 한국어 더빙에서 음성과 입의 타이밍을 정밀하게 맞추는 일이 남아 있습니다. 특히 TA2.0의 치아 자동 라벨은 검증 정밀도 82.6%로 학습 채택 기준 85%에 미달했습니다. 한국어 동기화 감독과 치아 노출도 회귀는 각각 별도 실험으로 기록했습니다.
+
+[전체 실험 이력](experiments/index.md) · [LNet과 SyncNet](experiments/lnet-syncnet.md) · [한국어 KoNet](experiments/konet.md) · [MotionDiT와 E350](experiments/ditto-motiondit.md) · [추가 영상](docs/demos.md) · [재현 범위](reproducibility/README.md) · [데이터와 라이선스](docs/data-and-licenses.md)
