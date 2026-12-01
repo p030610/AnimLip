@@ -11,28 +11,28 @@
 <table>
   <tr><th width="50%">English</th><th width="50%">한국어</th></tr>
   <tr>
-    <td><b>부드러운 채색 · 어린 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/68046837-08a3-409b-b8db-64ae27453d08"></video></td>
-    <td><b>반실사 일러스트 · 흰 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/7941fd0e-2065-4cf5-8b45-1d3f76f2b752"></video></td>
+    <td><b>부드러운 채색 · 어린 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/ee7bcf58-2ad5-427d-b96d-58df76feba96"></video></td>
+    <td><b>반실사 일러스트 · 흰 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/11f639ee-b7f2-41ea-9d40-ef1a96af1d5f"></video></td>
   </tr>
   <tr>
-    <td><b>굵은 선과 음영 · 남성 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/6e57eda6-bad9-4bde-a683-5feeab43dfcf"></video></td>
-    <td><b>흑백 만화 · 선화 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/05b2c42e-372d-426a-8c3d-f293b5394059"></video></td>
+    <td><b>굵은 선과 음영 · 남성 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/29cbd055-0767-4a35-aa5e-e73121f6db76"></video></td>
+    <td><b>흑백 만화 · 선화 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/fa491269-9054-427e-9170-3de08fa68f00"></video></td>
   </tr>
   <tr>
-    <td><b>애니메이션풍 · 사선 클로즈업</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/bcd45809-055f-4c84-97de-b0923a29129b"></video></td>
-    <td><b>애니메이션풍 · 푸른 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/b8ea8419-a08a-4b65-bd9b-86a2fa2388c9"></video></td>
+    <td><b>애니메이션풍 · 사선 클로즈업</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/ed6a32f9-15c1-4242-82d0-5b1599f8eee8"></video></td>
+    <td><b>애니메이션풍 · 푸른 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/f647cc6d-f51e-4441-a7d7-fa6494942c96"></video></td>
   </tr>
   <tr>
-    <td><b>수채화풍 · 파스텔 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/309eed08-16e7-43ac-b47b-cfc47aa467c2"></video></td>
-    <td><b>흑백 일러스트 · 명암과 질감</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/64dd77b3-aa5e-40f2-a340-60732725b23c"></video></td>
+    <td><b>수채화풍 · 파스텔 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/0431b652-4cc0-485a-8496-aeef005fe068"></video></td>
+    <td><b>흑백 일러스트 · 명암과 질감</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/f0287459-fa4e-4826-8757-33c90918e2a5"></video></td>
   </tr>
   <tr>
-    <td><b>3D풍 · 푸른 조명</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/baa0b82c-3c0a-4e41-93c9-1c05b82dce22"></video></td>
-    <td><b>3D풍 · 큰 눈과 둥근 얼굴</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/7058e5d4-c075-4f38-af1c-595c9ca42de0"></video></td>
+    <td><b>3D풍 · 푸른 조명</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/a8901ea6-4d90-47cf-a98d-b1a107893060"></video></td>
+    <td><b>3D풍 · 큰 눈과 둥근 얼굴</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/6892dc76-ba43-42ec-a3c4-464bc3ca9a7b"></video></td>
   </tr>
 </table>
 
-모두 직접 학습한 MotionDiT의 <strong>350 epoch 체크포인트(E350)</strong>로 새로 생성한 결과입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
+참조 얼굴 한 장과 음성으로 생성한 <strong>AnimLip 데모</strong>입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
 
 ## 같은 대사에서 머리와 입을 따로 움직이기
 

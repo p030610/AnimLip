@@ -1,0 +1,156 @@
+{
+  "model": "Official released Ditto v0.4 HuBERT MotionDiT; not the independently trained E350 checkpoint",
+  "checkpoint_sha256": "40ef5aa80b76e9fc45a0f606cdd507bbeb09d3d078b016ac61fc47e369be8c94",
+  "reference_frame": 0,
+  "frames": 249,
+  "fps": 25,
+  "seed": 1701,
+  "scale_adapter": "none; released native scale",
+  "emotion": "native condition 4",
+  "head": "relative predicted pitch/yaw/roll and translation, source scale",
+  "blink": "upstream 15-frame eye template; open intervals [55,86]; peaks at frames 62 and 163; not predicted from speech",
+  "display_crop": {
+    "x": 128,
+    "y": 0,
+    "width": 512,
+    "height": 768,
+    "source_size": [
+      768,
+      768
+    ]
+  },
+  "audio": "original TA2 speech; AAC stream copied when making presentation crop",
+  "clips": [
+    {
+      "clip": "clip_09516",
+      "reference_id": "ref_04369",
+      "language": "en",
+      "file": "assets/demos/animated-gallery/AnimLip_en_09516.mp4",
+      "sha256": "1e7e09405ecd3f5f092d7a1a520bea5a8961ac8533eb983b4f4ee494eb417f5e",
+      "github_attachment": "https://github.com/user-attachments/assets/a8901ea6-4d90-47cf-a98d-b1a107893060",
+      "pose_range_degrees": [
+        16.74444580078125,
+        12.972686767578125,
+        2.2307281494140625
+      ]
+    },
+    {
+      "clip": "clip_09890",
+      "reference_id": "ref_06805",
+      "language": "en",
+      "file": "assets/demos/animated-gallery/AnimLip_en_09890.mp4",
+      "sha256": "f586c460b8080d3520621d30ed6b401de21811c482d0db49f295f8a8a5bc2f0a",
+      "github_attachment": "https://github.com/user-attachments/assets/ee7bcf58-2ad5-427d-b96d-58df76feba96",
+      "pose_range_degrees": [
+        10.674301147460938,
+        8.377967834472656,
+        4.057281494140625
+      ]
+    },
+    {
+      "clip": "clip_07923",
+      "reference_id": "ref_06231",
+      "language": "en",
+      "file": "assets/demos/animated-gallery/AnimLip_en_07923.mp4",
+      "sha256": "a14778fd1ed2862c87ae0a047f51b8c84250f0e1fdc3ccf7e1b147fb0c85c58d",
+      "github_attachment": "https://github.com/user-attachments/assets/ed6a32f9-15c1-4242-82d0-5b1599f8eee8",
+      "pose_range_degrees": [
+        13.762748718261719,
+        20.127578735351562,
+        5.239891052246094
+      ]
+    },
+    {
+      "clip": "clip_02659",
+      "reference_id": "ref_06563",
+      "language": "en",
+      "file": "assets/demos/animated-gallery/AnimLip_en_02659.mp4",
+      "sha256": "1970c7c886da668aa5e391b49684ea1bed114db47362862bf1ca286d3a3bad8d",
+      "github_attachment": "https://github.com/user-attachments/assets/29cbd055-0767-4a35-aa5e-e73121f6db76",
+      "pose_range_degrees": [
+        9.78594970703125,
+        14.378929138183594,
+        4.364585876464844
+      ]
+    },
+    {
+      "clip": "clip_09323",
+      "reference_id": "ref_06026",
+      "language": "en",
+      "file": "assets/demos/animated-gallery/AnimLip_en_09323.mp4",
+      "sha256": "9cb74121fd59b2dd488039462e8ab4f0cc491e1e1223dc37e7cfd965e307c3e1",
+      "github_attachment": "https://github.com/user-attachments/assets/0431b652-4cc0-485a-8496-aeef005fe068",
+      "pose_range_degrees": [
+        9.974777221679688,
+        12.585891723632812,
+        2.9620285034179688
+      ]
+    },
+    {
+      "clip": "clip_06852",
+      "reference_id": "ref_07081",
+      "language": "ko",
+      "file": "assets/demos/animated-gallery/AnimLip_ko_06852.mp4",
+      "sha256": "f559a291a348541e91bb86a6e7d76326456abe226bf24b04b4e7a10236762b46",
+      "github_attachment": "https://github.com/user-attachments/assets/f647cc6d-f51e-4441-a7d7-fa6494942c96",
+      "pose_range_degrees": [
+        9.646072387695312,
+        13.744476318359375,
+        4.252189636230469
+      ]
+    },
+    {
+      "clip": "clip_02063",
+      "reference_id": "ref_04642",
+      "language": "ko",
+      "file": "assets/demos/animated-gallery/AnimLip_ko_02063.mp4",
+      "sha256": "47c5c1203ecd5df88ebac1483ff7b8f1375c275429fdcc83c5c270e5e69a3b50",
+      "github_attachment": "https://github.com/user-attachments/assets/11f639ee-b7f2-41ea-9d40-ef1a96af1d5f",
+      "pose_range_degrees": [
+        12.019767761230469,
+        9.252113342285156,
+        3.9963912963867188
+      ]
+    },
+    {
+      "clip": "clip_05640",
+      "reference_id": "ref_00629",
+      "language": "ko",
+      "file": "assets/demos/animated-gallery/AnimLip_ko_05640.mp4",
+      "sha256": "d9531d30d27e95fede87138f15722169495a82f12673da79578348521256e5ab",
+      "github_attachment": "https://github.com/user-attachments/assets/fa491269-9054-427e-9170-3de08fa68f00",
+      "pose_range_degrees": [
+        7.06402587890625,
+        8.984176635742188,
+        4.455284118652344
+      ]
+    },
+    {
+      "clip": "clip_00962",
+      "reference_id": "ref_02105",
+      "language": "ko",
+      "file": "assets/demos/animated-gallery/AnimLip_ko_00962.mp4",
+      "sha256": "bf9e8b31d01bd6b532720a22189c36b8982c85a8909c98d0773ca401a602d04e",
+      "github_attachment": "https://github.com/user-attachments/assets/6892dc76-ba43-42ec-a3c4-464bc3ca9a7b",
+      "pose_range_degrees": [
+        12.597763061523438,
+        13.709793090820312,
+        3.8589859008789062
+      ]
+    },
+    {
+      "clip": "clip_01613",
+      "reference_id": "ref_02799",
+      "language": "ko",
+      "file": "assets/demos/animated-gallery/AnimLip_ko_01613.mp4",
+      "sha256": "a5caff1ac0565cda4957f5cd5733a4a784e302135bd855130cca210502393e9b",
+      "github_attachment": "https://github.com/user-attachments/assets/f0287459-fa4e-4826-8757-33c90918e2a5",
+      "pose_range_degrees": [
+        11.980751037597656,
+        12.324722290039062,
+        3.5835113525390625
+      ]
+    }
+  ],
+  "demo_label": "AnimLip"
+}
