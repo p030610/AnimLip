@@ -12,7 +12,7 @@ This archive includes aggregate research records and attributed edited TA2.0 exa
 
 ## Model and tool material
 
-No checkpoint, source snapshot, or dependency wheel is bundled. The [replay note](../reproducibility/score-replay.md) records official upstream locations and the software license observed for Ditto, LatentSync, MuseTalk, VideoReTalking, Wav2Vec2, and Whisper. Obtain each item from its owner, pin the selected version, and keep its current license and notices with the run.
+No checkpoint, source snapshot, or dependency wheel is bundled. Obtain each item from its owner, pin the selected version, and keep its current license and notices with the run.
 
 Third-party rights remain with their respective owners. Code, weights, data, face analysis, audio processing, rendering assets, portraits, voices, source recordings, and third-party outputs can each carry separate terms. Review every downloaded asset and component notice before a fresh run or redistribution.
 

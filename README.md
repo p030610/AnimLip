@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5
 ![HuBERT 음성과 참조 얼굴 조건을 받는 MotionDiT, Teeth Score Regressor, 얼굴 특징 워핑과 SPADE 디코더를 잇는 구조](assets/previews/softcon-pipeline.webp)
 
 1. **음성에서 모션을 예측합니다.** HuBERT 음성 특징을 영상의 25 fps에 맞춥니다. MotionDiT는 음성과 참조 얼굴 조건으로 노이즈를 제거해 프레임별 표정 변위, 머리 회전, 이동, 스케일을 예측합니다. 학습 시 여섯 모션 그룹별로 위치·속도·가속도 오차와 구간 경계의 연속성을 함께 봅니다.
-2. **치아 노출을 별도로 표현합니다.** *Teeth Score*는 치아가 적게 보이는 상태에서 많이 보이는 상태까지를 나타내는 스칼라입니다. 같은 크기로 입을 벌려도 치아가 보이는 정도는 다를 수 있습니다. 위 영상이 보여주는 제어는 머리 각도와 입 모션 배율입니다. [치아 노출 회귀 실험](experiments/teeth-visibility.md)
+2. **치아 노출을 별도로 표현합니다.** *Teeth Score*는 치아가 적게 보이는 상태에서 많이 보이는 상태까지를 나타내는 스칼라입니다. 같은 크기로 입을 벌려도 치아가 보이는 정도는 다를 수 있습니다. 위 영상이 보여주는 제어는 머리 각도와 입 모션 배율입니다.
 3. **참조 얼굴을 새 자세로 렌더링합니다.** 기준 프레임에서 외형 특징을 한 번 추출하고, 예측한 3D 키포인트에 맞춰 특징을 워핑합니다. SPADE 디코더가 이를 RGB 프레임으로 복원합니다. 렌더러 학습 설계에는 전체 얼굴 영상·얼굴·입술 영역의 Perceptual/GAN 손실과 참조 인물을 보존하는 Face-ID 손실을 사용합니다.
 
 연구에 사용한 데이터는 실사 발화 영상 HDTF 15.8시간, VoxCeleb2 9.38시간, 다국어 애니메이션 TA2.0 30.3시간으로 총 약 55.5시간입니다.
@@ -60,4 +60,4 @@ AnimLip의 강점으로 보고한 결과는 다양한 스타일에서 영상을 
 
 선화에서 치아와 입 안쪽을 안정적으로 구분하는 일, 한국어 더빙에서 음성과 입의 타이밍을 정밀하게 맞추는 일이 남아 있습니다. 특히 TA2.0의 치아 자동 라벨은 검증 정밀도 82.6%로 학습 채택 기준 85%에 미달했습니다. 한국어 동기화 감독과 치아 노출도 회귀는 각각 별도 실험으로 기록했습니다.
 
-[전체 실험 이력](experiments/index.md) · [LNet과 SyncNet](experiments/lnet-syncnet.md) · [한국어 KoNet](experiments/konet.md) · [MotionDiT와 E350](experiments/ditto-motiondit.md) · [추가 영상](docs/demos.md) · [재현 범위](reproducibility/README.md) · [데이터와 라이선스](docs/data-and-licenses.md)
+[추가 영상](docs/demos.md) · [데이터와 라이선스](docs/data-and-licenses.md)

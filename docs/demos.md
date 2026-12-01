@@ -1,6 +1,6 @@
 # Demonstrations
 
-These selected clips are qualitative research examples that make individual behaviors easier to inspect. Metrics and protocols are recorded in the linked experiment notes. All published frames use synthetic animation from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset); no real-person or game footage is included.
+These selected clips are qualitative research examples that make individual behaviors easier to inspect. All published frames use synthetic animation from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset); no real-person or game footage is included.
 
 ## SOFTCON showcase
 
