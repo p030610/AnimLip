@@ -32,14 +32,13 @@
   </tr>
 </table>
 
-모두 직접 학습한 MotionDiT의 **350 epoch 체크포인트(E350)**로 새로 생성한 결과입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
+모두 직접 학습한 MotionDiT의 <strong>350 epoch 체크포인트(E350)</strong>로 새로 생성한 결과입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
 
 ## 같은 대사에서 머리와 입을 따로 움직이기
 
-<video controls muted playsinline src="https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5"></video>
+https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5
 
 **영어 제어 시연 · 9.96초.** 위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 영상도 E350으로 생성했습니다.
-
 
 ## 음성에서 얼굴 영상까지
 
@@ -53,7 +52,7 @@
 
 ## 스타일화된 얼굴에서 무엇이 달라지는가
 
-<video controls muted playsinline src="https://github.com/user-attachments/assets/701e9acb-815a-424b-9a3c-d894a1d7d506"></video>
+https://github.com/user-attachments/assets/701e9acb-815a-424b-9a3c-d894a1d7d506
 
 **한국어 모델 비교 · 9.96초.**　위쪽은 얼굴 전체, 아래쪽은 같은 시점의 입 확대입니다. 입을 닫을 때 입술 선이 이어지는지, 입 주변의 단색 피부에 흐린 그라데이션이 생기는지 비교할 수 있습니다. 이 영상의 화면 표기에서 **AnimLip**은 기존 시연에 사용한 공식 Ditto 가중치 결과이고, **E350**은 직접 학습한 체크포인트 결과입니다. 이어지는 세 열은 VideoReTalking, LatentSync 1.5, MuseTalk 1.5입니다. [클립 출처와 전처리](docs/demos.md#softcon-showcase)
 
