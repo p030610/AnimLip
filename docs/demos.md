@@ -1,6 +1,6 @@
 # Demonstrations
 
-These selected clips are qualitative research examples that make individual behaviors easier to inspect. All published frames use synthetic animation from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset); no real-person or game footage is included.
+These selected clips are qualitative research examples that make individual behaviors easier to inspect. The published demonstration videos use synthetic animation from the [TA2.0 Animation Dataset](https://huggingface.co/datasets/neosapience/TA2.0_animation_dataset); no real-person or game footage is included.
 
 ## SOFTCON showcase
 
@@ -11,7 +11,15 @@ The two clips below come from the [TA2.0 Animation Dataset](https://huggingface.
 | [English E350 control](../assets/demos/ta2-e350-controls-en.mp4) | TA2 `clip_06131`, reference frame 0. E350 (epoch 350, update 506450) and the frozen renderer. The same seed-1701 motion is rendered with yaw offsets −10°, 0°, +10° or lip gains 0.65×, 1.00×, 1.45× relative to the TA2 base lip gain of 2. The lower row is a synchronized mouth crop. |
 | [Korean model comparison](../assets/demos/ta2-model-comparison-ko.mp4) | TA2 `clip_06449`, original speech. From left to right: ground truth, released Ditto (on-screen label **AnimLip**), trained **E350**, VideoReTalking, LatentSync 1.5, MuseTalk 1.5. Both Ditto-family runs use reference frame 6. For this presentation edit the missing face boxes were interpolated for MuseTalk and VideoReTalking. This edit is separate from the benchmark success counts. |
 
-The pipeline illustration in the README reproduces Figure 1 from the author's [final AJOU SOFTCON poster](https://softcon.ajou.ac.kr/works/works?uid=2530).
+The README includes the pipeline illustration (Figure 1) and three original-resolution still figures (Figures 2–4) extracted from the author's [submitted AJOU SOFTCON document](https://softcon.ajou.ac.kr/works/works?uid=2530). These figures retain their original labels and pixels; no new inference or metric evaluation was performed to add them.
+
+| Still figure | Content and interpretation |
+| --- | --- |
+| [Motion controls](../assets/figures/motion-controls.jpg) | Figure 2. Mouth gain, head orientation and eye control. The saved character-render receipt identifies E350, source clip 04618, frame 45. The bottom Teeth Score 0/1 mouth close-ups are a separately supplied illustration, not a tooth edit of the character above. |
+| [Style comparison](../assets/figures/style-comparison.jpg) | Figure 3. Selected GT/model outputs with red mouth-region boxes. Model names follow the original figure. It is a qualitative illustration, not a claim that every displayed AnimLip still has the same checkpoint provenance as the four current E350 demo videos. |
+| [Speech across identities](../assets/figures/speech-identities.jpg) | Figure 4. One driving utterance and five character identities at selected sound positions. The left column is the audio-source video, not paired ground truth for each generated identity. |
+
+The source speech/character examples follow the TA2 attribution below. The separate mouth close-ups are author-supplied presentation material, not a redistributed dataset.
 
 ## Character gallery archive
 
