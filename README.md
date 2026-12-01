@@ -6,39 +6,27 @@
 
 ## 말하고, 고개를 움직이고, 눈을 깜빡이는 캐릭터
 
-**영어 5편 · 한국어 5편.** 채색 일러스트, 흑백 선화, 수채화풍, 3D풍 캐릭터를 담았습니다. 아래 재생 버튼을 누르면 **이 페이지 안에서** 각 9.96초 영상을 볼 수 있습니다. **기본은 음소거**이며, 플레이어의 스피커 버튼으로 원래 발화 음성을 들을 수 있습니다.
+**E350 · 영어 2편 · 한국어 2편.** 직접 학습한 350-epoch 체크포인트의 결과 중 얼굴 형태와 입의 열림·닫힘 변화가 비교적 안정적인 네 예시를 골랐습니다. 아래 재생 버튼을 누르면 **이 페이지 안에서** 각 9.96초 영상을 볼 수 있습니다. **기본은 음소거**이며, 플레이어의 스피커 버튼으로 원래 발화 음성을 들을 수 있습니다.
 
 <table>
   <tr><th width="50%">English</th><th width="50%">한국어</th></tr>
   <tr>
-    <td><b>부드러운 채색 · 어린 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/ee7bcf58-2ad5-427d-b96d-58df76feba96"></video></td>
-    <td><b>반실사 일러스트 · 흰 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/11f639ee-b7f2-41ea-9d40-ef1a96af1d5f"></video></td>
+    <td><b>부드러운 채색 · 어린 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/68046837-08a3-409b-b8db-64ae27453d08"></video></td>
+    <td><b>애니메이션풍 · 푸른 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/b8ea8419-a08a-4b65-bd9b-86a2fa2388c9"></video></td>
   </tr>
   <tr>
-    <td><b>굵은 선과 음영 · 남성 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/29cbd055-0767-4a35-aa5e-e73121f6db76"></video></td>
-    <td><b>흑백 만화 · 선화 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/fa491269-9054-427e-9170-3de08fa68f00"></video></td>
-  </tr>
-  <tr>
-    <td><b>애니메이션풍 · 사선 클로즈업</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/ed6a32f9-15c1-4242-82d0-5b1599f8eee8"></video></td>
-    <td><b>애니메이션풍 · 푸른 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/f647cc6d-f51e-4441-a7d7-fa6494942c96"></video></td>
-  </tr>
-  <tr>
-    <td><b>수채화풍 · 파스텔 캐릭터</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/0431b652-4cc0-485a-8496-aeef005fe068"></video></td>
-    <td><b>흑백 일러스트 · 명암과 질감</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/f0287459-fa4e-4826-8757-33c90918e2a5"></video></td>
-  </tr>
-  <tr>
-    <td><b>3D풍 · 푸른 조명</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/a8901ea6-4d90-47cf-a98d-b1a107893060"></video></td>
-    <td><b>3D풍 · 큰 눈과 둥근 얼굴</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/6892dc76-ba43-42ec-a3c4-464bc3ca9a7b"></video></td>
+    <td><b>3D풍 · 푸른 조명</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/baa0b82c-3c0a-4e41-93c9-1c05b82dce22"></video></td>
+    <td><b>반실사 일러스트 · 흰 머리 초상</b><br><video controls muted playsinline src="https://github.com/user-attachments/assets/7941fd0e-2065-4cf5-8b45-1d3f76f2b752"></video></td>
   </tr>
 </table>
 
-참조 얼굴 한 장과 음성으로 생성한 <strong>AnimLip 데모</strong>입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
+참조 얼굴 한 장과 음성으로 생성한 <strong>AnimLip E350 데모</strong>입니다. 머리 자세를 참조 프레임에 고정하지 않고 예측한 회전·이동을 사용했습니다. **눈 깜빡임은 음성 예측과 별도로 렌더러의 깜빡임 템플릿을 적용한 제어**입니다. 큰 눈을 가진 일부 캐릭터에서는 눈꺼풀이 부분적으로만 닫힙니다. [생성 설정·출처와 검토 범위](docs/natural-motion-demos.md)
 
 ## 같은 대사에서 머리와 입을 따로 움직이기
 
 https://github.com/user-attachments/assets/496d6387-1785-4b15-8d6e-b54b828598c5
 
-**영어 제어 시연 · 9.96초.** 위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 제어 시연은 별도로 학습한 E350으로 생성했습니다.
+**영어 제어 시연 · 9.96초.** 위쪽은 입 모션을 고정하고 머리의 좌우 각도를 −10°, 0°, +10°로 바꿉니다. 아래쪽은 머리를 고정하고 입 움직임만 0.65배, 1.00배, 1.45배로 바꿉니다. 세 열은 한 번 예측한 모션과 같은 음성을 공유합니다. 이 제어 시연도 E350으로 생성했습니다.
 
 ## 음성에서 얼굴 영상까지
 
